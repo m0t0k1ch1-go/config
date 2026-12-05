@@ -38,7 +38,7 @@ func lookup(ctx context.Context, resolverMap map[string]Resolver, refs ...string
 				ok     bool
 			)
 			if scheme, key, ok = strings.Cut(ref, referenceSeparator); !ok {
-				return "", fmt.Errorf("invalid reference %q: must have a scheme", ref)
+				return "", fmt.Errorf("invalid reference %q: must have scheme", ref)
 			}
 
 			if resolver, ok = resolverMap[scheme]; !ok {

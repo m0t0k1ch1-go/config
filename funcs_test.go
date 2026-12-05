@@ -40,7 +40,7 @@ func TestLookup(t *testing.T) {
 			{
 				"single reference: missing scheme",
 				[]string{"foo"},
-				`invalid reference "foo": must have a scheme`,
+				`invalid reference "foo": must have scheme`,
 			},
 			{
 				"single reference: unknown scheme",
